@@ -4,7 +4,7 @@
 
 <h1 align="center"> Abubeker Abe | Full-Stack Engineer</h1>
 
-<h2 align="center"> Building fintech, Web3, automation, and mobile products. </h2>
+<h2 align="center"> building end-to-end web, mobile, and automation solutions.</h2>
 
 ###
 
